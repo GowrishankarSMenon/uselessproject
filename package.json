@@ -1,0 +1,28 @@
+{
+  "name": "wifi-motivation-app",
+  "version": "1.0.0",
+  "description": "Get motivational quotes based on your Wi-Fi signal strength.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "keywords": [],
+  "author": "YourName",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "dependencies": {
+    "node-wifi": "^2.0.16"
+  },
+  "build": {
+    "appId": "com.yourname.wifimotivation",
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    }
+  }
+}
